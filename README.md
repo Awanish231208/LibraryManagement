@@ -25,19 +25,29 @@ View Issued Books,
 Technologies Used
 
 
-Java
-JDBC
-MySQL
-Eclipse IDE
-MySQL Connector/J
+Java, 
+JDBC, 
+MySQL, 
+Eclipse IDE, 
+MySQL Connector/J, 
 
 How to Run
 
 Install Java JDK 17 or later.
+
+
 Install MySQL Server.
+
+
 Create the database using the database.sql script.
+
+
 Add the MySQL Connector/J JAR file to the project.
+
+
 Update the database username and password in DBConnection.java.
+
+
 Run the Main.java file.
 
 Project Modules
