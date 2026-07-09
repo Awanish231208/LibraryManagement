@@ -7,20 +7,20 @@ connectivity.
 Features
 
 
-Admin Login------------------------------->username: admin password:- admin123
-Add New Book
-Update Book Details
-Delete Book
-Search Book by ID
-Search Book by Title
-View All Books
-Add Student
-Update Student
-Delete Student
-View All Students
-Issue Book
-Return Book
-View Issued Books
+Admin Login------------------------------->username: admin password:- admin123,
+Add New Book,
+Update Book Details,
+Delete Book,
+Search Book by ID,
+Search Book by Title,
+View All Books,
+Add Student,
+Update Student,
+Delete Student,
+View All Students,
+Issue Book,
+Return Book,
+View Issued Books,
 
 Technologies Used
 
